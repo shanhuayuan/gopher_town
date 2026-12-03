@@ -1,0 +1,12 @@
+database:
+  sql:
+    Host: mysql.orbstack.orb.local
+    user: root
+    password: mysqladmin
+    port: 3306
+    database: gopher_town
+
+
+app:
+  mode: debug
+  port: :5001
